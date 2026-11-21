@@ -8,7 +8,6 @@ worker/wrangler.production.jsonc
 .dist/
 .DS_Store
 docs/
-AGENTS.md
 TASKS.md
 
 # Claude Code personal files
