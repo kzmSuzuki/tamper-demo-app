@@ -10,3 +10,7 @@ worker/wrangler.production.jsonc
 docs/
 AGENTS.md
 TASKS.md
+
+# Claude Code personal files
+CLAUDE.local.md
+.claude/settings.local.json
